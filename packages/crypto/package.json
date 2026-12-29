@@ -14,7 +14,7 @@
     "test": "vitest run --coverage"
   },
   "dependencies": {
-    "libsodium-wrappers-sumo": "0.8.4"
+    "libsodium-wrappers-sumo": "0.9.0"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "~4.1.12",
